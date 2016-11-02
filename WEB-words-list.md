@@ -4,14 +4,28 @@
 ### 電気信号　アナログ、デジタル
 - コンピューターの中は全て0と１ （電気信号on/off）
   - ０または１ = ２進法
-  - ２進法 0,1,10,11,100,101 
+- ２進法 0,1,10,11,100,101 
 - １0進法 0,１,２,３,４,５
   - 普段私たちが使用      
-- １６進方（　　　　　　　　　　　　　　　　　　　　　　　　　0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,
+- １６進方　　0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,
   - カラーコード表示 #RRGGBB
 
+### アナログ
+- データー化されていない
+- 連続した値（自然界にある音、温度、光）
+- レコード
 
-### コンピュータ仕組み
+### デジタル
+- データー化したもの
+- 離散した値（コンピューターの世界にある）
+- CD
+
+### デジタル化
+- 時間と値を規則的に切り取りデーター化
+- アナログ信号に対して、切り捨てや切り上げで対応
+- デジタル信号は壊れにくく、コンピューター処理が簡単
+
+### コンピューター仕組み
 #### ソフトウェア 目に見ない思考
 - OS Windows Linux
   - アプリケーション ブラウザ
@@ -49,7 +63,6 @@
 
 
 
-
 ### URL
 - 例 http://www.aiueo.co.jp:80/kana/agyo.html
 - スキーム http://
@@ -72,16 +85,17 @@
   - IE, Safari, Google Chrom, Fire Foxなど　　    
 
 ### 参照リンク
-- [1]:国民のための情報セキュリティサイト  インターネットの仕組み
-- [2]:なんでものびるWEB  WEBサーバーとは何か？WEBサイト運営者に必要な基礎知識
-- [3]:インターネットとかシロクマとか  WEBサイトの仕組みをやさしく解説してみる（１）
-- [4]:WEBで学ぶ情報処理概論  ドメインとは
-- [5]:@ IT  
+[1]:国民のための情報セキュリティサイト  インターネットの仕組み
+[2]:なんでものびるWEB  WEBサーバーとは何か？WEBサイト運営者に必要な基礎知識
+[3]:インターネットとかシロクマとか  WEBサイトの仕組みをやさしく解説してみる（１）
+[4]:WEBで学ぶ情報処理概論  ドメインとは
+[5]:デジタル回路入門（１）
+
 [1]:http://www.soumu.go.jp/main_sosiki/joho_tsusin/security/basic/service/02.html
 [2]:https://nandemo-nobiru.com/web-5118/
 [3]:http://white-bear.info/archives/1843
 [4]:http://www.infonet.co.jp/ueyama/ip/glossary/domain.html
-[5]:http://www.atmarkit.co.jp/ait/articles/0812/03/news139.html
+[5]:https://www.renesas.com/ja-jp/support/technical-resources/engineer-school/digital-circuits-01-and-circuit-or-circuit-not-circuit.html
 
 ## WEBサイトの仕組み
 ###　サイトパーツ
@@ -111,47 +125,96 @@
   - クリックすると任意で指定したページ内へジャンプ
 
 ## WEB開発基礎知識
-###　フロントエンド　
+### フロントエンド　
   - ユーザーと直接データのやり取りを行う要素
   - WEBブラウザ上で動作
-  - HTML, Java Script,
-  -
-    -
+  - HTML, Java Script
 
 ### バックエンド 
   - ユーザーから見えないところでデーター処理や保存など行う要素
   -　サーバー上で動作
   - PHP, Java
-    -
-###　HTML
+
+### HTML
 - Hyper Text Markup Language
-- WEB上の文章をきじゅつするためのマークアップ言語の一つ
-- WEBページの
+- WEB上の文章を記述するためのマークアップ言語の一つ
 - 文章の構造をつくる
 
-###　CSS
+### CSS
 - Cascading Style Sheet
 - WEBページのスタイルを指定するための言語
 - 色づけやサイズ変更の装飾をおこなう
 
 ### マルチメディア
-- 画像
-  - 赤、青、緑の3色の強さを調節し表現
-- 動画
-- 音声
-  - 空気の振動を電圧の振動に変え\、電圧振動を数値化したもの
-- テキスト
-- データー
-- フラッシュ
+- いろいろな情報をデーター処理しひとまとめにして扱うこと
+  - 画像
+    - 赤、青、緑の3色の強さを調節し表現
+  - 動画
+  - 音声
+    - 空気の振動を電圧の振動に変え\、電圧振動を数値化したもの
+  - テキスト
+  - データー
+  - フラッシュ
 
 
 ###参照リンク
-- [1]:HTMLクイックリファレンス 　CSSの基本
-- [2]:THE WEB KANZAKI  ３０分HTML入門
-- [3]:Code部 「超」初心者のためにPHPとフロントエンド言語の違いをサクッと解説 
-- [4]:Airnet  5章デジタル化の方法
+[1]:HTMLクイックリファレンス 　CSSの基本
+[2]:THE WEB KANZAKI  ３０分HTML入門
+[3]:Code部 「超」初心者のためにPHPとフロントエンド言語の違いをサクッと解説 
+[4]:Airnet  5章デジタル化の方法
 
 [1]:http://www.htmq.com/csskihon/001.shtml
 [2]:http://www.kanzaki.com/docs/html/lesson1.html
 [3]:https://blog.codecamp.jp/programming_introduction
 [4]:http://www4.airnet.ne.jp/domen/cbyc57.htm
+
+
+## WEBセキュリティ
+### httpとhttps
+- http
+  - Hyper Text Transfer Protocol
+  - 通信プロトコル
+  - WEBページ上の通信などの約束事
+
+- https
+  - httpにセキュリティ機能追加(saf)
+  - WEBページとの通信を暗号化されている
+  - フォームに入力された個人情報を不正アクセスから守る
+
+### Basic認証、セッション認証
+#### Basic認証
+- インターネット上（HTTP）にある認証システム
+  - ログイン画面など
+  - cookie認証同様
+    - 最初の登録以降はブラウザでIDとパスワードの保持可能
+    - 毎回打ち込む手間が省ける
+    - Cookie
+      - HTTPにおけるWebサーバとWebブラウザ間で状態を管理するプロトコル
+      - Webブラウザに保存された情報のこと
+
+#### セッション認証
+- サーバーがクライアントに特定IDを渡す
+
+### 参照外部リンク
+[1]:BROOM PROMOTION  httpとhttps（SSL）の違いは、直球と魔球くらい違う
+[2]:Basic認証
+[3]:システム奮闘記  セッション管理とクッキーの入門
+[4]:セキュリティ対策はばっちり？ セッションとCookieの違いとPHPでの使い方をご紹介！
+
+[1]:https://www.bloom-promotion.jp/journal/web-knowledge/http-https-ssl-difference.html
+[2]:http://wa3.i-3-i.info/word164.html
+[3]:http://www.geocities.jp/sugachan1973/doc/funto62.html
+[4]:https://amg-solution.jp/blog/7061
+
+## WEBマーケティング
+###　アクセス解析
+
+### SEO
+
+### 著作権
+
+### 参照外部リンク
+- [1]:
+-
+-
+[1]:
