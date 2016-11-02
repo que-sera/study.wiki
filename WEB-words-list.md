@@ -4,8 +4,8 @@
 ### 電気信号　アナログ、デジタル
 - コンピューターの中は全て0と１ （電気信号on/off）
   - ０または１ = ２進法
-  - ２進法(binary) 0,1,10,11,100,101 
-- １0進法(decimal) 0,１,２,３,４,５
+  - ２進法 0,1,10,11,100,101 
+- １0進法 0,１,２,３,４,５
   - 普段私たちが使用      
 - １６進方（　　　　　　　　　　　　　　　　　　　　　　　　　0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,
   - カラーコード表示 #RRGGBB
@@ -24,7 +24,6 @@
 ####IPアドレス　
   - コンピューターの住所
   - 2進法（３２桁）で表示
-    -
     - コンピューター用
     - 00000000.00000000.00000000.0000001 
   - １０進法（１６桁）で表示
@@ -43,7 +42,7 @@
   - 情報を提供する
   - WEBサーバー
     - WEBページを表示するためのデーターファイルが保存
-　　　　　　　　- それらのデーターファイルをブラウザに送信（提供）する
+    - それらのデーターファイルをブラウザに送信（提供）する
     - 画像データーやHTMLファイルを保管
     - 通常のPCに対し、高性能CPU、高速ディスク、大容量メモリ
     - 通常のPCでもWEBサーバーソフトをインストールするとWEBサーバーとして利用可能
@@ -73,14 +72,17 @@
   - IE, Safari, Google Chrom, Fire Foxなど　　    
 
 ### 参照リンク
-- [1]:国民のための情報セキュリティサイト　　インターネットの仕組み
-- [2]:なんでものびるWEB WEBサーバーとは何か？WEBサイト運営者に必要な基礎知識
-- [3]:インターネットとかシロクマとか　WEBサイトの仕組みをやさしく解説してみる（１）
-- [4]:WEBで学ぶ情報処理概論　ドメインとは
+- [1]:国民のための情報セキュリティサイト  インターネットの仕組み
+- [2]:なんでものびるWEB  WEBサーバーとは何か？WEBサイト運営者に必要な基礎知識
+- [3]:インターネットとかシロクマとか  WEBサイトの仕組みをやさしく解説してみる（１）
+- [4]:WEBで学ぶ情報処理概論  ドメインとは
+- [5]:@ IT  
 [1]:http://www.soumu.go.jp/main_sosiki/joho_tsusin/security/basic/service/02.html
 [2]:https://nandemo-nobiru.com/web-5118/
 [3]:http://white-bear.info/archives/1843
 [4]:http://www.infonet.co.jp/ueyama/ip/glossary/domain.html
+[5]:http://www.atmarkit.co.jp/ait/articles/0812/03/news139.html
+
 ## WEBサイトの仕組み
 ###　サイトパーツ
 - ファビコン
@@ -110,45 +112,46 @@
 
 ## WEB開発基礎知識
 ###　フロントエンド　
-  -
-    -
+  - ユーザーと直接データのやり取りを行う要素
+  - WEBブラウザ上で動作
+  - HTML, Java Script,
   -
     -
 
 ### バックエンド 
-  -
-    -
-  -
+  - ユーザーから見えないところでデーター処理や保存など行う要素
+  -　サーバー上で動作
+  - PHP, Java
     -
 ###　HTML
 - Hyper Text Markup Language
-- マークアップ言語の一つ
+- WEB上の文章をきじゅつするためのマークアップ言語の一つ
 - WEBページの
+- 文章の構造をつくる
 
 ###　CSS
 - Cascading Style Sheet
 - WEBページのスタイルを指定するための言語
--　参照リンク
-  - HTML クイックリファレンス　CSSの基本
-  - http://www.htmq.com/csskihon/001.shtml
+- 色づけやサイズ変更の装飾をおこなう
 
 ### マルチメディア
--
-  -
--
-  -
+- 画像
+  - 赤、青、緑の3色の強さを調節し表現
+- 動画
+- 音声
+  - 空気の振動を電圧の振動に変え\、電圧振動を数値化したもの
+- テキスト
+- データー
+- フラッシュ
 
 
-###
-## Markdown
-  - One of Markup Language which struct the text file for web writers
-  - file extension : .md
-  - Use "#" as tag
+###参照リンク
+- [1]:HTMLクイックリファレンス 　CSSの基本
+- [2]:THE WEB KANZAKI  ３０分HTML入門
+- [3]:Code部 「超」初心者のためにPHPとフロントエンド言語の違いをサクッと解説 
+- [4]:Airnet  5章デジタル化の方法
 
-## HTML
-  - One of Markup Language like Markdown
-  - File extension : .html
-  - Use "<" & "/>" as tag 
-#### 外部参照リンク
-[THE WEB KANZAKI][３０分HTML入門]
-[３０分HTML入門]://www.kanzaki.com/docs/html/lesson1.html
+[1]:http://www.htmq.com/csskihon/001.shtml
+[2]:http://www.kanzaki.com/docs/html/lesson1.html
+[3]:https://blog.codecamp.jp/programming_introduction
+[4]:http://www4.airnet.ne.jp/domen/cbyc57.htm
