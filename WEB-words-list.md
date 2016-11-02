@@ -254,15 +254,10 @@
 
 ### 参照外部リンク
 
-[1]:BROOM PROMOTION  httpとhttps(SSL)の違いは、直球と魔球くらい違う
-[2]:Basic認証
-[3]:システム奮闘記  セッション管理とクッキーの入門
-[4]:セキュリティ対策はばっちり？ セッションとCookieの違いとPHPでの使い方をご紹介！
-
-[1]:https://www.bloom-promotion.jp/journal/web-knowledge/http-https-ssl-difference.html
-[2]:http://wa3.i-3-i.info/word164.html
-[3]:http://www.geocities.jp/sugachan1973/doc/funto62.html
-[4]:https://amg-solution.jp/blog/7061
+- [httpとhttps(SSL)の違いは、直球と魔球くらい違う](https://www.bloom-promotion.jp/journal/web-knowledge/http-https-ssl-difference.html)
+- [Basic認証](http://wa3.i-3-i.info/word164.html)
+- [システム奮闘記  セッション管理とクッキーの入門](http://www.geocities.jp/sugachan1973/doc/funto62.html)
+- [セッションとCookieの違いとPHPでの使い方をご紹介！](https://amg-solution.jp/blog/7061)
 
 -----
 
@@ -285,14 +280,8 @@
 ### 著作権
 
 ### 参照外部リンク
-- [1]:
-- [2]: アクセス解析できる無料解析ツールおすすめ10選比較
-- [3]: SEO HACKS  SEO(検索エンジン最適化)とは
-- [4]: freet
-[1]:http://liskul.com/free-traffic-analysis-tools-12214#01
-[2]:http://seolaboratory.jp/other/2016071137946.php
-[3]:http://www.seohacks.net/basic/knowledge/seo/
-[4]:https://ferret-plus.com/1733
+- [アクセス解析できる無料解析ツールおすすめ10選比較](http://liskul.com/free-traffic-analysis-tools-12214#01)
+- [SEO(検索エンジン最適化)とは](http://seolaboratory.jp/other/2016071137946.php)
 
 -----
 
