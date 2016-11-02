@@ -1,15 +1,15 @@
-# WEB words list
-
-
+# WEB用語
 
 ## インターネット基礎知識　
-### 電気信号　
+### 電気信号　アナログ、デジタル
 - コンピューターの中は全て0と１ （電気信号on/off）
-  - on/off = ２進法
+  - ０または１ = ２進法
   - ２進法(binary) 0,1,10,11,100,101 
-- １0進法(decimal) 0,１,２,３,４,５      
-- １６進方（　　　　　　　　　　　　　　　　　　　　　　　　　
+- １0進法(decimal) 0,１,２,３,４,５
+  - 普段私たちが使用      
+- １６進方（　　　　　　　　　　　　　　　　　　　　　　　　　0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,
   - カラーコード表示 #RRGGBB
+
 
 ### コンピュータ仕組み
 #### ソフトウェア 目に見ない思考
@@ -17,23 +17,42 @@
   - アプリケーション ブラウザ
 
 #### ハードウェア　目に見える物質
-- CPU 頭脳
+- CPU 頭脳　
 - メモリ　記憶（メモ程度の記録）
 - ハードディスク 記録   
 
+####IPアドレス　
+  - コンピューターの住所
+  - 2進法（３２桁）で表示
+    -
+    - コンピューター用
+    - 00000000.00000000.00000000.0000001 
+  - １０進法（１６桁）で表示
+    - 人用
+    - 192.23.23.111
+　　　　
 
 ### インターネットの仕組み　
-- 情報提供のサーバー
-- サービスを利用するクライアント
-- IPアドレス　コンピューターの住所
-  - ドメイン
+- ネットワーク
+  - 複数の回線が通信末端でつながり通信ができること
+- クライアント
+  - サービスを利用する
+  - 情報提供を受ける
+- 　サーバー
+  - サービスを提供する
+  - 情報を提供する
+  - WEBサーバー
+    - WEBページを表示するためのデーターファイルが保存
+　　　　　　　　- それらのデーターファイルをブラウザに送信（提供）する
+    - 画像データーやHTMLファイルを保管
+    - 通常のPCに対し、高性能CPU、高速ディスク、大容量メモリ
+    - 通常のPCでもWEBサーバーソフトをインストールするとWEBサーバーとして利用可能
 
 
-### WEBサーバー
 
 
-### URL 
-#### 例 http://www.aiueo.co.jp:80/kana/agyo.html
+### URL
+- 例 http://www.aiueo.co.jp:80/kana/agyo.html
 - スキーム http://
   - https:　
 - ホスト名 www.
@@ -43,16 +62,25 @@
   - 組織固有ドメイン aiueo
   - ホスト＋ドメイン名 = IPアドレスになる
     - http://123.123.111.222/kana/agyo.html
+  - メールアドレスでは
+    - aiueo@gmail.comのgmail.com部分
 - ボート番号 :80  
 - ディレクトリ /kana
 - ファイル名 /agyo.html
 
 ### ブラウザ
 - インターネットでHPを閲覧するためのソフト
-− IE, Safari, Google Chrom, Fire Fox　　    
+  - IE, Safari, Google Chrom, Fire Foxなど　　    
 
-
-
+### 参照リンク
+- [1]:国民のための情報セキュリティサイト　　インターネットの仕組み
+- [2]:なんでものびるWEB WEBサーバーとは何か？WEBサイト運営者に必要な基礎知識
+- [3]:インターネットとかシロクマとか　WEBサイトの仕組みをやさしく解説してみる（１）
+- [4]:WEBで学ぶ情報処理概論　ドメインとは
+[1]:http://www.soumu.go.jp/main_sosiki/joho_tsusin/security/basic/service/02.html
+[2]:https://nandemo-nobiru.com/web-5118/
+[3]:http://white-bear.info/archives/1843
+[4]:http://www.infonet.co.jp/ueyama/ip/glossary/domain.html
 ## WEBサイトの仕組み
 ###　サイトパーツ
 - ファビコン
@@ -93,9 +121,25 @@
   -
     -
 ###　HTML
+- Hyper Text Markup Language
+- マークアップ言語の一つ
+- WEBページの
+
 ###　CSS
+- Cascading Style Sheet
+- WEBページのスタイルを指定するための言語
+-　参照リンク
+  - HTML クイックリファレンス　CSSの基本
+  - http://www.htmq.com/csskihon/001.shtml
+
+### マルチメディア
+-
+  -
+-
+  -
 
 
+###
 ## Markdown
   - One of Markup Language which struct the text file for web writers
   - file extension : .md
@@ -105,5 +149,6 @@
   - One of Markup Language like Markdown
   - File extension : .html
   - Use "<" & "/>" as tag 
-
-## 
+#### 外部参照リンク
+[THE WEB KANZAKI][３０分HTML入門]
+[３０分HTML入門]://www.kanzaki.com/docs/html/lesson1.html
