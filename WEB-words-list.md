@@ -208,13 +208,27 @@
 
 ## WEBマーケティング
 ###　アクセス解析
+- サイトを訪れたユーザーの行動を記録・分析し、サイト運用に役立てるツール
+- Googleアナリスク
+  - 日本の上場企業の半数以上が導入 
 
 ### SEO
+- Search Engine Optimization
+- 検索エンジン最適化の意味
+  - 検索結果でWEBサイトがより多く露出されるために行う一連の取り組み
+  - 検索を通じてビジネスを成長させること
+  - 広告(リスティング)とは異なり、アクセスを獲得しても、直接的な費用がかからない
+　- 
+
 
 ### 著作権
 
 ### 参照外部リンク
 - [1]:
--
--
-[1]:
+- [2]: アクセス解析できる無料解析ツールおすすめ１０選比較
+- [3]: SEO HACKS  SEO(検索エンジン最適化)とは
+- [4]:　freet
+[1]:http://liskul.com/free-traffic-analysis-tools-12214#01
+[2]:http://seolaboratory.jp/other/2016071137946.php
+[3]:http://www.seohacks.net/basic/knowledge/seo/
+[4]:https://ferret-plus.com/1733
