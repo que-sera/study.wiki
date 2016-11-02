@@ -48,6 +48,10 @@
   - アナログ信号に対して、切り捨てや切り上げで対応
   - デジタル信号は壊れにくく、コンピュータ処理が簡単
 
+### 参照リンク
+
+- [デジタル回路入門](https://www.renesas.com/ja-jp/support/technical-resources/engineer-school/digital-circuits-01-and-circuit-or-circuit-not-circuit.html)
+
 -----
 
 ## コンピュータの仕組み
@@ -126,17 +130,10 @@
 
 ### 参照リンク
 
-国民のための情報セキュリティサイト  インターネットの仕組み
-[2]:なんでものびるWEB  WEBサーバとは何か？WEBサイト運営者に必要な基礎知識
-[3]:インターネットとかシロクマとか  WEBサイトの仕組みをやさしく解説してみる(1)
-[4]:WEBで学ぶ情報処理概論  ドメインとは
-[5]:デジタル回路入門(1)
-
-[1]:http://www.soumu.go.jp/main_sosiki/joho_tsusin/security/basic/service/02.html
-[2]:https://nandemo-nobiru.com/web-5118/
-[3]:http://white-bear.info/archives/1843
-[4]:http://www.infonet.co.jp/ueyama/ip/glossary/domain.html
-[5]:https://www.renesas.com/ja-jp/support/technical-resources/engineer-school/digital-circuits-01-and-circuit-or-circuit-not-circuit.html
+- [インターネットの仕組み](http://www.soumu.go.jp/main_sosiki/joho_tsusin/security/basic/service/02.html)
+- [WEBサーバとは何か](https://nandemo-nobiru.com/web-5118/)
+- [WEBサイトの仕組みをやさしく解説してみる](http://white-bear.info/archives/1843)
+- [WEBでドメインとは](http://www.infonet.co.jp/ueyama/ip/glossary/domain.html)
 
 -----
 
@@ -217,15 +214,10 @@
 
 ###参照リンク
 
-[1]:HTMLクイックリファレンス  CSSの基本
-[2]:THE WEB KANZAKI  30分HTML入門
-[3]:Code部 「超」初心者のためにPHPとフロントエンド言語の違いをサクッと解説
-[4]:Airnet  5章デジタル化の方法
-
-[1]:http://www.htmq.com/csskihon/001.shtml
-[2]:http://www.kanzaki.com/docs/html/lesson1.html
-[3]:https://blog.codecamp.jp/programming_introduction
-[4]:http://www4.airnet.ne.jp/domen/cbyc57.htm
+- [HTMLクイックリファレンス  CSSの基本](http://www.htmq.com/csskihon/001.shtml)
+- [THE WEB KANZAKI  30分HTML入門](http://www.kanzaki.com/docs/html/lesson1.html)
+- [Code部 「超」初心者のためにPHPとフロントエンド言語の違いをサクッと解説](https://blog.codecamp.jp/programming_introduction)
+- [5章デジタル化の方法](http://www4.airnet.ne.jp/domen/cbyc57.htm)
 
 -----
 
