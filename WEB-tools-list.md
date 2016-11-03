@@ -10,3 +10,10 @@
 
 - Issue
   - タスク単位で使用する / Use it each task unit
+
+
+## Bracket
+
+- http://brackets.io/
+
+- テキストエディタ
