@@ -1,6 +1,6 @@
-## WEB tools list
+## タスク管理ツール
 
-## Github
+### Github
 
 - https://github.com/
 
@@ -11,9 +11,40 @@
 - Issue
   - タスク単位で使用する / Use it each task unit
 
+### Redmine
 
-## Brackets
+- http://redmine.jp/
+
+- 
+
+### Torello
+- https://trello.com/
+
+- タスクが一目でわかるボードと、各タスクをカードとしてボードに表示
+
+- 
+
+## エディタ
+
+### Brackets
 
 - http://brackets.io/
 
-- テキストエディタ
+
+
+## バージョン管理ツール
+
+- 誰が、いつ、何をどのように、ファイルを変更したかを記録
+- 各変更ごとに記憶し、変更点を確認することや復元することが可能
+- 集中管理方法（CVS, Subversion）
+- 分散管理方法(Git, Mercurial) 
+
+
+
+コードレビュー(Github)
+キャプチャ
+Grep
+Google developer ツール
+圧縮、解凍
+ファイルストレージ
+黒い画面
