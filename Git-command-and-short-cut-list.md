@@ -1,6 +1,23 @@
 ## Command list
 
-#### ` git status`  変更されたファイルの一覧表示
+
+- `cd レポジトリ名`　ディレクトリ移動
+```
+~/Documents/sandbox/gittest$ cd ../../study
+~/Documents/study$ 
+```
+
+- `mkdir　 ディレクトリ名` ディレクトリ作成
+```
+~/Documents/sandbox/gittest$ mkdir sample2
+```
+- ディレクトリがない場合
+```
+~/Documents/sandbox/gittest$ cd ../sandbox
+-bash: cd: ../sandbox: No such file or directory
+```
+
+- ` git status`  変更されたファイルの一覧表示
 ```
 ~/Documents/sandbox/gittest$ git status
 On branch master
@@ -12,6 +29,21 @@ Changes not staged for commit:
 
 	modified:   test.txt
 ```
+
+- `rm ファイル名` ファイルの削除
+```
+```
+
+#### ``
+```
+```
+
+
+####``
+```
+```
+
+
 
 #### `git diff` 変更された箇所を確認
 ```
@@ -27,7 +59,7 @@ index 08cf7f1..8b5a697 100644
 \ No newline at end of file
 ```
 
-#### `git add 'file name' `　更新したファイルをstageへ追加
+#### `git add ファイル名 `　更新したファイルをstageへ追加
 ```
 ~/Documents/sandbox/gittest$ git add test.txt
 ```
