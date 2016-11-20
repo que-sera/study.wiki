@@ -44,8 +44,7 @@ Changes not staged for commit:
 ```
 
 
-
-#### `git diff` 変更された箇所を確認
+- `git diff` 変更された箇所を確認
 ```
 ~/Documents/sandbox/gittest$ git diff
 diff --git a/test.txt b/test.txt
@@ -59,12 +58,12 @@ index 08cf7f1..8b5a697 100644
 \ No newline at end of file
 ```
 
-#### `git add ファイル名 `　更新したファイルをstageへ追加
+- `git add ファイル名 `　更新したファイルをstageへ追加
 ```
 ~/Documents/sandbox/gittest$ git add test.txt
 ```
 
-#### `git add --cached` stagingととHEADの差分表示
+- `git add --cached` stagingととHEADの差分表示
 ```
 ~/Documents/sandbox/gittest$ git diff --cached
 diff --git a/.DS_Store b/.DS_Store
@@ -80,7 +79,7 @@ index 9daeafb..8b5a697 100644
 +it is test to know how to use git and git hub
 ```
 
-#### `git commit -m 'message'` stagingからHEADへコミット
+- `git commit -m 'message'` stagingからHEADへコミット
 ```
 ~/Documents/sandbox/gittest$ git commit -m 'Checking how to push'
 [master 44c3021] Checking how to push
@@ -88,7 +87,7 @@ index 9daeafb..8b5a697 100644
  create mode 100644 .DS_Store
 ```
 
-#### `git push origin master` リモートリポジトリへプッシュ
+- `git push origin master` リモートリポジトリへプッシュ
 ```
 ~/Documents/sandbox/gittest$ git push origin master
 Counting objects: 6, done.
