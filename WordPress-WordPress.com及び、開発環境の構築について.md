@@ -35,7 +35,8 @@
     - クックパッド
   - プラグイン（機能追加）が可能)
   - フレームワークの一つ
- 
+    - 外部参照リンク
+      - http://postd.cc/what-is-a-web-framework/
 - WordPress.com
   - WordPressを使用し、アカウント登録のみでサイト運用を始められるWebサービス
     - hatenaブログやAmebloもWebサービス
