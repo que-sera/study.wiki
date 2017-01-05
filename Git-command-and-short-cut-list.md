@@ -98,6 +98,12 @@ Total 4 (delta 0), reused 0 (delta 0)
 To https://github.com/que-sera/gittest.git
    828de86..44c3021  master -> master
 ```
+- `ifconfig`
+  - ipアドレスの確認
+
+- `php -S `ip address`
+  - URLの確認
+
 -----
 ## Short Cut
 
