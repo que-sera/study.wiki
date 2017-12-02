@@ -101,8 +101,13 @@ To https://github.com/que-sera/gittest.git
 - `ifconfig`
   - ipアドレスの確認
 
-- `php -S `ip address`
-  - URLの確認
+- `php -S ip address:port`
+  - e.g. `php -S localhost:8080`
+  - PHPビルトインWEBサーバー立ち上げ (終了時は`Ctrl-C`)
+  - ローカル環境でPHPの動きを確認
+
+- `pwd`
+  - print working directory　作業中のディレクトリ確認
 
 -----
 ## Short Cut
